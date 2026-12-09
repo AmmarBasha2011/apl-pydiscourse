@@ -1,20 +1,20 @@
 {
-  "name": "pydiscourse",
-  "package": "pydiscourse",
-  "version": "1.0.0",
-  "title": "مكتبة pydiscourse — مكتبة pydiscourse للغة APL للغة APL",
-  "description": "مكتبة pydiscourse للغة APL. كلمات عربية للغة APL تلف حزمة pydiscourse.",
-  "entry": "pydiscourse_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pydiscourse"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pydiscourse"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pydiscourse"
+ "name": "pydiscourse",
+ "package": "pydiscourse",
+ "version": "1.0.0",
+ "title": "مكتبة pydiscourse للغة APL",
+ "description": "مكتبة pydiscourse للغة APL. كلمات عربية للغة APL تلف حزمة pydiscourse.",
+ "entry": "pydiscourse_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pydiscourse"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pydiscourse"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pydiscourse"
 }
