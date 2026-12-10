@@ -3,7 +3,7 @@
  "package": "pydiscourse",
  "version": "1.0.0",
  "title": "مكتبة pydiscourse للغة APL",
- "description": "مكتبة pydiscourse للغة APL. كلمات عربية للغة APL تلف حزمة pydiscourse.",
+ "description": "إدارة منتديات Discourse بأسماء عربية: العملاء والمواضيع والدخول الموحّد.",
  "entry": "pydiscourse_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
