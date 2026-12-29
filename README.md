@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة pydiscourse للغة APL
 
 مكتبة pydiscourse للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pydiscourse`.
